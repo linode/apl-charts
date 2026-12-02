@@ -346,4 +346,3 @@ To migrate from the standard `postgresql-cluster` to `pgvector-cluster`:
 
 - `postgresql-cluster`: Standard PostgreSQL cluster without vector extensions
 - `redis-cluster`: For caching vector search results
-- `rabbitmq-cluster`: For vector processing job queues
