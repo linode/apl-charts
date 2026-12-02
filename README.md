@@ -24,7 +24,7 @@ The `k8s-deployments-canary` Helm chart can be used to create 2 Kubernetes `Depl
 
 ## knative-service
 
-The `knative-service` Helm chart can be used to create a Knative `Service` (to deploy a single image), a `Service` and a  `ServiceAccount`. Optionally a Prometheus `ServiceMonitor` can be created.
+The `knative-service` Helm chart can be used to create a Knative `Service` (to deploy a single image), a `Service` and a `ServiceAccount`. Optionally a Prometheus `ServiceMonitor` can be created.
 
 ## postgresql-cluster
 
@@ -37,9 +37,3 @@ The `postgresql-cluster` Helm chart can be used to create a cloudnativepg Postgr
 ## redis-cluster
 
 The `redis-cluster` Helm chart can be used to create a Redis master-replica cluster.
-
-## rabbitmq-cluster
-
-The `rabbitmq-cluster` Helm chart can be used to create a `RabbitmqCluster`, `queues` and `Policy`s.
-
-Using the `rabbitmq-cluster` Helm chart requires `RabbitMQ` to be enabled by a platform administrator.

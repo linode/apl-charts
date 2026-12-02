@@ -4,7 +4,6 @@ rbac:
   k8s-deployments-canary: null
   knative-service: null
   redis-ha: null
-  rabbitmq-cluster: null
   postgresql-cluster: null
   pgvector-cluster: null
 betaCharts:
